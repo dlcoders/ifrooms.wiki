@@ -15,7 +15,6 @@ Clone o repositório do projeto para o seu ambiente local:
 
 ```bash
 git clone https://github.com/seu-usuario/seu-projeto.git
-cd seu-projeto
 ```
 
 ## Criação de Ambiente Virtual
