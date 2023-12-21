@@ -14,7 +14,6 @@ Se o Python e o pip não estiverem instalados, faça o download e instale a part
 Clone o repositório do projeto para o seu ambiente local:
 
 ```bash
-Copy code
 git clone https://github.com/seu-usuario/seu-projeto.git
 cd seu-projeto
 ```
@@ -54,7 +53,7 @@ Execute as migrações para criar o banco de dados:
 
 ```Bash
 python manage.py migrate
-
+```
 ## Execução do Servidor
 Inicie o servidor de desenvolvimento:
 
