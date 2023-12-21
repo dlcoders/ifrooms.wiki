@@ -29,7 +29,7 @@ Em sistemas Unix/Linux, você pode usar:
 
 ```Bash
 python3 -m venv venv
-
+```
 ## Ative o ambiente virtual:
 
 Em Windows:
