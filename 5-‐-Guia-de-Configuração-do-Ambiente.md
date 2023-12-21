@@ -8,7 +8,7 @@ Certifique-se de ter o Python e o pip (gerenciador de pacotes do Python) instala
 python --version
 pip --version
 ```
-## Se o Python e o pip não estiverem instalados, faça o download e instale a partir do [site oficial do Python](https://www.python.org/).
+### Se o Python e o pip não estiverem instalados, faça o download e instale a partir do [site oficial do Python](https://www.python.org/).
 
 ## Clone do Repositório
 Clone o repositório do projeto para o seu ambiente local:
