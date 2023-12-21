@@ -10,7 +10,7 @@ pip --version
 ```
 ## Se o Python e o pip não estiverem instalados, faça o download e instale a partir do [site oficial do Python](https://www.python.org/).
 
-Clone do Repositório
+## Clone do Repositório
 Clone o repositório do projeto para o seu ambiente local:
 
 ```bash
@@ -19,66 +19,55 @@ git clone https://github.com/seu-usuario/seu-projeto.git
 cd seu-projeto
 ```
 
-
-
-
-Use o código com cuidado. Saiba mais
-Se o Python e o pip não estiverem instalados, faça o download e instale a partir do site oficial do Python.
-
-Clone do Repositório
-Clone o repositório do projeto para o seu ambiente local:
-
-Bash
-git clone https://github.com/seu-usuario/seu-projeto.git
-cd seu-projeto
-Use o código com cuidado. Saiba mais
-Criação de Ambiente Virtual
+## Criação de Ambiente Virtual
 É uma prática recomendada criar um ambiente virtual para isolar as dependências do projeto.
 
-Bash
+```Bash
 python -m venv venv
-Use o código com cuidado. Saiba mais
+```
+
 Em sistemas Unix/Linux, você pode usar:
 
-Bash
+```Bash
 python3 -m venv venv
-Use o código com cuidado. Saiba mais
-Ative o ambiente virtual:
+
+## Ative o ambiente virtual:
 
 Em Windows:
 
-Bash
+```Bash
 venv\Scripts\activate
-Use o código com cuidado. Saiba mais
-Em Unix/Linux:
+```
+## Em Unix/Linux:
 
-Bash
+```Bash
 source venv/bin/activate
-Use o código com cuidado. Saiba mais
-Instalação de Dependências
+```
+## Instalação de Dependências
 Instale as dependências do projeto usando o arquivo requirements.txt:
 
-Bash
+```Bash
 pip install -r requirements.txt
-Use o código com cuidado. Saiba mais
-Configuração do Banco de Dados
+```
+## Configuração do Banco de Dados
 Execute as migrações para criar o banco de dados:
 
-Bash
+```Bash
 python manage.py migrate
-Use o código com cuidado. Saiba mais
-Execução do Servidor
+
+## Execução do Servidor
 Inicie o servidor de desenvolvimento:
 
-Bash
+```Bash
 python manage.py runserver
-Use o código com cuidado. Saiba mais
+````
 O servidor estará disponível em http://localhost:8000/.
 
-Rodando o requirements.txt
+## Rodando o requirements.txt
 Se, por algum motivo, você precisar instalar as dependências manualmente a partir do requirements.txt, execute o seguinte comando:
 
-Bash
+```Bash
 pip install -r requirements.txt
-Use o código com cuidado. Saiba mais
+```
+
 Isso instalará todas as dependências listadas no arquivo requirements.txt no seu ambiente virtual.
