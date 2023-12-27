@@ -9,3 +9,11 @@ O sistema exibirá a lista de salas do campus, permitindo ao servidor selecionar
 O sistema permitirá ao servidor fazer reservas de salas, sendo esta reserva deferida ou não pelo administrador, que avaliará as condições do laboratório ou da sala no que diz respeito à manutenção, funcionalidade do espaço, condições de equipamentos necessários e logística empregado.
 
 O sistema também manterá um histórico completo de todas as reservas, incluindo datas, horários, usuários responsáveis e status das reservas, além da possibilidade dos requerentes de agendamentos avaliarem a qualidade das salas e fornecer um feedback sobre a experiência de reserva.
+
+Principais Funcionalidades:
+
+- Cadastrar e a manter permissões dos usuários do sistema.
+- Cadastrar e a manter salas e laboratórios.
+- Cadastrar e a manter reservas de salas ou laboratórios.
+- Visualizar histórico das reservas solicitadas
+- Visualizar calendário geral exibindo as reservas, geral e individual.
