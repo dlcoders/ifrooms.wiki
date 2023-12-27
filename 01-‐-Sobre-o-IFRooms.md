@@ -12,8 +12,9 @@ O sistema também manterá um histórico completo de todas as reservas, incluind
 
 Principais Funcionalidades:
 
-- Cadastrar e a manter permissões dos usuários do sistema.
 - Cadastrar e a manter salas e laboratórios.
 - Cadastrar e a manter reservas de salas ou laboratórios.
-- Visualizar histórico das reservas solicitadas
-- Visualizar calendário geral exibindo as reservas, geral e individual.
+- Visualizar histórico das reservas solicitadas.
+- Visualizar calendário geral exibindo as reservas.
+- Cadastrar e a manter permissões dos usuários do sistema.
+
